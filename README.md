@@ -1,21 +1,28 @@
-### Hi, I'm Umair 👋
+# Hi, I'm Umair 👋
 
-I'm a multi-disciplinary engineer. I build products from the ground up, combining visual precision with full-stack engineering. I don't identify with one specific stack; I pick up whatever a problem actually calls for.
+**AI-Native Engineer building software for humans and AI.**
 
-- Currently building production ready applications end-to-end. Frontend, backend, database, and deployment
-- I also design UI/product work on the side. A few projects have gained real organic traction
-- Comfortable across the full lifecycle: architecture, API design, data modeling, deployment, and the interface users actually touch
-- Actively expanding into new stacks and AI-driven engineering workflows
+I build products from the ground up and pick whatever stack the problem calls for. That includes designing systems that work well for the people using them and for the AI agents working alongside them.
+
+- Currently building production-ready applications end to end: frontend, backend, database, and deployment
+- I also do UI and product design on the side, and a few projects have gained real organic traction
+- Comfortable across the full lifecycle: architecture, API design, data modeling, deployment, and the interface users touch
+- Expanding into new stacks and AI-driven engineering workflows
 
 ---
 
-**What I actually do:**
+## What AI-native means in my work
 
-I bridge the gap between aesthetic vision and production code. Whether it's a backend API, a database schema, a frontend interface, or the design behind it. I build the whole thing, not just my slice of it.
+Software has two audiences now: the person using it and the model behind the API. I build for both, pairing clean UX with agent-ready APIs, tool surfaces, and data models.
 
-- **Engineering** — scalable APIs, relational data modeling, real-time systems, cloud deployment
-- **Design** — UI systems, typography, and interaction design that survive contact with real code
-- **Business awareness** — I've done lead generation work too, so I build with outcomes in mind, not just elegance
+## What I do
+
+I handle both the design and the production code, from backend APIs and database schemas to frontend interfaces and the UI behind them.
+
+- **Engineering:** scalable APIs, relational data modeling, real-time systems, and cloud deployment
+- **AI-native engineering:** APIs and tool surfaces built for AI consumers, plus AI-assisted development workflows
+- **Design:** UI systems, typography, and interaction design that survive contact with real code
+- **Business awareness:** I've done lead generation work too, so I build with outcomes in mind, not just elegance
 
 ---
 
